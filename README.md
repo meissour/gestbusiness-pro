@@ -10,6 +10,8 @@
 
 ### [⬇️ تحميل لويندوز 7](https://github.com/meissour/gestbusiness-pro/raw/main/GestBusinessPro-Win7-Setup.exe)
 
+### [📱 تحميل تطبيق الهاتف (Android)](https://github.com/meissour/gestbusiness-pro/raw/main/GestBusiness-Mobile.apk)
+
 **7 أيام تجربة فابور.** للتفعيل والأسئلة، واتساب: [0702419492](https://wa.me/212702419492)
 
 ![نقطة البيع](img/sale.jpg)
@@ -32,6 +34,16 @@
 ![البيع بالكريدي](img/credit.jpg)
 
 ![الربح](img/profit.jpg)
+
+## تطبيق الهاتف
+
+كتشوف فيه السلعة والأثمنة والستوك والإحصائيات، وكتسكاني الباركود بالكاميرا، بلا أنترنيت.
+
+1. ثبت `GestBusiness-Mobile.apk` فالتلفون (Android 7 ولا كثر). إلا طلب منك Android الموافقة على التثبيت من المتصفح، تأكد بلي حملتيه من هاد الصفحة.
+2. اختار رمز PIN من 4 أرقام.
+3. دخل ملف JSON اللي خرجتيه من برنامج الكمبيوتر. باش تشوف المعلومات الجديدة، دخل ملف جديد.
+
+![تطبيق الهاتف](img/phone.jpg)
 
 ## كيفاش تثبتو
 
@@ -56,4 +68,5 @@ Logiciel Windows de gestion pour librairies : point de vente, stock, crédits cl
 ```
 3570ca7b096132af97a55ff421ff4aaaf0ceb86e87bdbe928d88aa6cf441528a  GestBusinessPro-Win10-Win11-Setup.exe
 c50976badde0a2de06012ca2307d75ae244e7075c130f72a1cdcc402db94aacc  GestBusinessPro-Win7-Setup.exe
+e6d369c4103c99068b740940b31134a35d5f3eaae544750f8ddb5e7795453117  GestBusiness-Mobile.apk (1.1)
 ```
