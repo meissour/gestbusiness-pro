@@ -14,6 +14,8 @@
 
 **7 أيام تجربة فابور.** للتفعيل والأسئلة، واتساب: [0702419492](https://wa.me/212702419492)
 
+▶️ [فيديو: شرح كامل بالدارجة](https://youtu.be/MtugkWdbCYw) · [قناة يوتيوب](https://www.youtube.com/@GestBusinessPro-Maktaba) · [صفحة فيسبوك](https://www.facebook.com/profile.php?id=61598330630009)
+
 ![نقطة البيع](img/sale.jpg)
 
 ## شنو كيدير
